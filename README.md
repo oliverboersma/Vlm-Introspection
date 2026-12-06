@@ -1,5 +1,7 @@
 # VLM Introspection: seen or thought?
 
+> **Shelved, December 2026.** See [`SHELVED.md`](SHELVED.md) for what was tried, what it showed, and why it stopped.
+
 When a concept is planted directly in a vision-language model's residual
 stream, does the model report it as something it **sees** in the image, or as
 something it is **thinking about**? This is a cross-modal follow-up to
